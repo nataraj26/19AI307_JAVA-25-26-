@@ -117,8 +117,8 @@ To write a Java program that defines a method cube(int x) which internally calls
  ```
 /*
 Program to implement a Methods using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -201,8 +201,8 @@ To write a Java program that defines a class BankAccount with private attributes
  ```
 /*
 Program to implement a Access Specifiers using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -300,8 +300,8 @@ To write a Java program that initializes object variables using a constructor an
  ```
 /*
 Program to implement a Variable scope and Constructor using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -386,8 +386,8 @@ To create an Employee class where the display() method returns the current objec
  ```
 /*
 Program to implement a Access Modifiers using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
