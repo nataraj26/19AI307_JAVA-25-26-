@@ -104,8 +104,8 @@ To simulate an airport radar communication system using the Singleton pattern, e
  ```
 /*
 Program to implement a SOLID Principles in Java Program
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -195,8 +195,8 @@ To write a Java program demonstrating aggregation, where a Department contains m
  ```
 /*
 Program to implement a Composition Concepts in Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -318,9 +318,8 @@ To develop a Java program that uses the Factory Pattern to generate different ty
 ## PROGRAM:
  ```
 /*
-Program to implement a Abstract Factory Pattern using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -418,8 +417,8 @@ Implement the Mediator pattern using a ChatRoom class to manage communication be
  ```
 /*
 Program to implement a  Pattern using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
