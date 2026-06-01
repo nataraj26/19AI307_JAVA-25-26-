@@ -98,8 +98,8 @@ To write a Java program that serializes a collection of Student objects (ArrayLi
  ```
 /*
 Program to implement a Serialization and Deserialization using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
