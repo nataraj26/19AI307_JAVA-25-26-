@@ -216,8 +216,8 @@ To create a Java program demonstrating method overriding by defining a base clas
  ```
 /*
 Program to implement a Polymorphism using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 ```
 
 ## SOURCE CODE:
@@ -333,8 +333,8 @@ To create an abstract class Decoder with an abstract method decodeMessage(), and
  ```
 /*
 Program to implement a Abstraction using Java
-Developed by: VAmsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -471,8 +471,8 @@ To design a unified controller system using Java Interfaces where different gami
  ```
 /*
 Program to implement a Interface using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -604,8 +604,8 @@ To write a Java program that defines an enum named GameLevel with constants EASY
  ```
 /*
 Program to implement a InnerClass using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -680,8 +680,8 @@ To write a Java program that checks whether a given number is prime by using the
  ```
 /*
 Program to implement a InnerClass using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
