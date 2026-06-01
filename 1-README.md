@@ -131,8 +131,8 @@ To write a Java program that accepts a code number and determines the security l
  ```
 /*
 Program to implement a conditional statement using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -202,8 +202,8 @@ To write a Java program that reads an integer from the user and displays all the
  ```
 /*
 Program to implement a Looping Statement using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -270,8 +270,8 @@ To write a Java program that reads an array of integers and finds the index of a
  ```
 /*
 Program to implement a Array concept using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
@@ -343,8 +343,8 @@ To write a Java program that finds the absolute value of a given number using th
  ```
 /*
 Program to implement a Strings and Math Function using Java
-Developed by: Vamsi Krishna G
-RegisterNumber: 212223220120
+Developed by: NATARAJ KUMARAN S
+RegisterNumber: 212223230137
 */
 ```
 
